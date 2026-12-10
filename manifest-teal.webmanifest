@@ -1,0 +1,21 @@
+{
+ "name": "Tailored Homes, Inc. Project Hub",
+ "short_name": "Tailored Homes",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#2F807A",
+ "icons": [
+  {
+   "src": "/icon-teal-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-teal-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
